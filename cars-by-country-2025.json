@@ -1,0 +1,1339 @@
+[
+  {
+    "flagCode": "SM",
+    "country": "San Marino",
+    "CarsBy1000People": 1606,
+    "CarsByCountryTotal": 53940,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "GG",
+    "country": "Guernsey",
+    "CarsBy1000People": 1389,
+    "CarsByCountryTotal": 88532,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "GI",
+    "country": "Gibraltar",
+    "CarsBy1000People": 1293,
+    "CarsByCountryTotal": 48641,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "JE",
+    "country": "Jersey",
+    "CarsBy1000People": 1234,
+    "CarsByCountryTotal": 127911,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "AD",
+    "country": "Andorra",
+    "CarsBy1000People": 1214,
+    "CarsByCountryTotal": 98183,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "LI",
+    "country": "Liechtenstein",
+    "CarsBy1000People": 1068,
+    "CarsByCountryTotal": 42579,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "BN",
+    "country": "Brunei",
+    "CarsBy1000People": 1012,
+    "CarsByCountryTotal": 452588,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "FI",
+    "country": "Finland",
+    "CarsBy1000People": 950,
+    "CarsByCountryTotal": 5336786,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "NZ",
+    "country": "New Zealand",
+    "CarsBy1000People": 934,
+    "CarsByCountryTotal": 4794156,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "MC",
+    "country": "Monaco",
+    "CarsBy1000People": 910,
+    "CarsByCountryTotal": 35500,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "US",
+    "country": "United States",
+    "CarsBy1000People": 850,
+    "CarsByCountryTotal": 283400986,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "MT",
+    "country": "Malta",
+    "CarsBy1000People": 823,
+    "CarsByCountryTotal": 438567,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "LU",
+    "country": "Luxembourg",
+    "CarsBy1000People": 818,
+    "CarsByCountryTotal": 550580,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "IM",
+    "country": "Isle of Man",
+    "CarsBy1000People": 782,
+    "CarsByCountryTotal": 65830,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "IS",
+    "country": "Iceland",
+    "CarsBy1000People": 779,
+    "CarsByCountryTotal": 306563,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "AU",
+    "country": "Australia",
+    "CarsBy1000People": 776,
+    "CarsByCountryTotal": 20142942,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "GU",
+    "country": "Guam",
+    "CarsBy1000People": 775,
+    "CarsByCountryTotal": 125455,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "IT",
+    "country": "Italy",
+    "CarsBy1000People": 753,
+    "CarsByCountryTotal": 44888074,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "EE",
+    "country": "Estonia",
+    "CarsBy1000People": 740,
+    "CarsByCountryTotal": 998852,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "PT",
+    "country": "Portugal",
+    "CarsBy1000People": 691,
+    "CarsByCountryTotal": 7198871,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "CA",
+    "country": "Canada",
+    "CarsBy1000People": 677,
+    "CarsByCountryTotal": 26302526,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "FR",
+    "country": "France",
+    "CarsBy1000People": 671,
+    "CarsByCountryTotal": 44444965,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "PL",
+    "country": "Poland",
+    "CarsBy1000People": 671,
+    "CarsByCountryTotal": 25757062,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "JP",
+    "country": "Japan",
+    "CarsBy1000People": 670,
+    "CarsByCountryTotal": 82876295,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "NO",
+    "country": "Norway",
+    "CarsBy1000People": 665,
+    "CarsByCountryTotal": 3628149,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "CZ",
+    "country": "Czech Republic",
+    "CarsBy1000People": 664,
+    "CarsByCountryTotal": 7082522,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "BH",
+    "country": "Bahrain",
+    "CarsBy1000People": 650,
+    "CarsByCountryTotal": 260000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "LT",
+    "country": "Lithuania",
+    "CarsBy1000People": 643,
+    "CarsByCountryTotal": 1811748,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "ES",
+    "country": "Spain",
+    "CarsBy1000People": 642,
+    "CarsByCountryTotal": 30724166,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "DE",
+    "country": "Germany",
+    "CarsBy1000People": 627,
+    "CarsByCountryTotal": 52714433,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "SK",
+    "country": "Slovakia",
+    "CarsBy1000People": 611,
+    "CarsByCountryTotal": 3335000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "CH",
+    "country": "Switzerland",
+    "CarsBy1000People": 603,
+    "CarsByCountryTotal": 5301789,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "BE",
+    "country": "Belgium",
+    "CarsBy1000People": 599,
+    "CarsByCountryTotal": 6977664,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "QA",
+    "country": "Qatar",
+    "CarsBy1000People": 591,
+    "CarsByCountryTotal": 1701346,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "SI",
+    "country": "Slovenia",
+    "CarsBy1000People": 581,
+    "CarsByCountryTotal": 1228051,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "AT",
+    "country": "Austria",
+    "CarsBy1000People": 572,
+    "CarsByCountryTotal": 5633525,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "NL",
+    "country": "Netherlands",
+    "CarsBy1000People": 562,
+    "CarsByCountryTotal": 10062194,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "AG",
+    "country": "Antigua and Barbuda",
+    "CarsBy1000People": 561,
+    "CarsByCountryTotal": 54891,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "GB",
+    "country": "United Kingdom",
+    "CarsBy1000People": 560,
+    "CarsByCountryTotal": 38000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "KW",
+    "country": "Kuwait",
+    "CarsBy1000People": 556,
+    "CarsByCountryTotal": 2375917,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "GR",
+    "country": "Greece",
+    "CarsBy1000People": 555,
+    "CarsByCountryTotal": 5777241,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "DM",
+    "country": "Dominica",
+    "CarsBy1000People": 550,
+    "CarsByCountryTotal": 40000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "DK",
+    "country": "Denmark",
+    "CarsBy1000People": 546,
+    "CarsByCountryTotal": 3220740,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "CY",
+    "country": "Cyprus",
+    "CarsBy1000People": 544,
+    "CarsByCountryTotal": 724925,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "MY",
+    "country": "Malaysia",
+    "CarsBy1000People": 542,
+    "CarsByCountryTotal": 17728482,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "SE",
+    "country": "Sweden",
+    "CarsBy1000People": 542,
+    "CarsByCountryTotal": 5682251,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "IE",
+    "country": "Ireland",
+    "CarsBy1000People": 536,
+    "CarsByCountryTotal": 2737924,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "KR",
+    "country": "South Korea",
+    "CarsBy1000People": 530,
+    "CarsByCountryTotal": 26000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "HR",
+    "country": "Croatia",
+    "CarsBy1000People": 530,
+    "CarsByCountryTotal": 2070123,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "CR",
+    "country": "Costa Rica",
+    "CarsBy1000People": 514,
+    "CarsByCountryTotal": 2600000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "HU",
+    "country": "Hungary",
+    "CarsBy1000People": 492,
+    "CarsByCountryTotal": 4763466,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "BG",
+    "country": "Bulgaria",
+    "CarsBy1000People": 482,
+    "CarsByCountryTotal": 3339338,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "KN",
+    "country": "Saint Kitts and Nevis",
+    "CarsBy1000People": 479,
+    "CarsByCountryTotal": 25321,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "RO",
+    "country": "Romania",
+    "CarsBy1000People": 477,
+    "CarsByCountryTotal": 9148003,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "LV",
+    "country": "Latvia",
+    "CarsBy1000People": 463,
+    "CarsByCountryTotal": 871153,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "NR",
+    "country": "Nauru",
+    "CarsBy1000People": 455,
+    "CarsByCountryTotal": 5000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "CL",
+    "country": "Chile",
+    "CarsBy1000People": 450,
+    "CarsByCountryTotal": 8800000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "SR",
+    "country": "Suriname",
+    "CarsBy1000People": 446,
+    "CarsByCountryTotal": 259370,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "DO",
+    "country": "Dominican Republic",
+    "CarsBy1000People": 442,
+    "CarsByCountryTotal": 4800000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "AR",
+    "country": "Argentina",
+    "CarsBy1000People": 430,
+    "CarsByCountryTotal": 20000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "GE",
+    "country": "Georgia",
+    "CarsBy1000People": 418,
+    "CarsByCountryTotal": 1563165,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "BB",
+    "country": "Barbados",
+    "CarsBy1000People": 417,
+    "CarsByCountryTotal": 120000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "IL",
+    "country": "Israel",
+    "CarsBy1000People": 406,
+    "CarsByCountryTotal": 4018357,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "BR",
+    "country": "Brazil",
+    "CarsBy1000People": 400,
+    "CarsByCountryTotal": 88000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "RS",
+    "country": "Serbia",
+    "CarsBy1000People": 389,
+    "CarsByCountryTotal": 2607956,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "MX",
+    "country": "Mexico",
+    "CarsBy1000People": 370,
+    "CarsByCountryTotal": 49000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "ME",
+    "country": "Montenegro",
+    "CarsBy1000People": 366,
+    "CarsByCountryTotal": 230000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "TW",
+    "country": "Taiwan",
+    "CarsBy1000People": 365,
+    "CarsByCountryTotal": 8536705,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "RU",
+    "country": "Russia",
+    "CarsBy1000People": 361,
+    "CarsByCountryTotal": 53000000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "AE",
+    "country": "United Arab Emirates",
+    "CarsBy1000People": 354,
+    "CarsByCountryTotal": 3500000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "UY",
+    "country": "Uruguay",
+    "CarsBy1000People": 348,
+    "CarsByCountryTotal": 1193904,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "BA",
+    "country": "Bosnia and Herzegovina",
+    "CarsBy1000People": 345,
+    "CarsByCountryTotal": 1131821,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "BY",
+    "country": "Belarus",
+    "CarsBy1000People": 343,
+    "CarsByCountryTotal": 3229935,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "OM",
+    "country": "Oman",
+    "CarsBy1000People": 335,
+    "CarsByCountryTotal": 1551496,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "TH",
+    "country": "Thailand",
+    "CarsBy1000People": 330,
+    "CarsByCountryTotal": 23500000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "TT",
+    "country": "Trinidad and Tobago",
+    "CarsBy1000People": 329,
+    "CarsByCountryTotal": 458712,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MD",
+    "country": "Moldova",
+    "CarsBy1000People": 323,
+    "CarsByCountryTotal": 982349,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "AL",
+    "country": "Albania",
+    "CarsBy1000People": 313,
+    "CarsByCountryTotal": 887000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "CO",
+    "country": "Colombia",
+    "CarsBy1000People": 296,
+    "CarsByCountryTotal": 15000000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "LB",
+    "country": "Lebanon",
+    "CarsBy1000People": 295,
+    "CarsByCountryTotal": 1866407,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "LS",
+    "country": "Lesotho",
+    "CarsBy1000People": 293,
+    "CarsByCountryTotal": 620000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "TR",
+    "country": "Turkey",
+    "CarsBy1000People": 285,
+    "CarsByCountryTotal": 24351118,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "GY",
+    "country": "Guyana",
+    "CarsBy1000People": 285,
+    "CarsByCountryTotal": 228000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "UA",
+    "country": "Ukraine",
+    "CarsBy1000People": 280,
+    "CarsByCountryTotal": 12000000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "BW",
+    "country": "Botswana",
+    "CarsBy1000People": 260,
+    "CarsByCountryTotal": 599460,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MV",
+    "country": "Maldives",
+    "CarsBy1000People": 241,
+    "CarsByCountryTotal": 131000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "GT",
+    "country": "Guatemala",
+    "CarsBy1000People": 237,
+    "CarsByCountryTotal": 4000000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "GD",
+    "country": "Grenada",
+    "CarsBy1000People": 237,
+    "CarsByCountryTotal": 27266,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "CN",
+    "country": "China",
+    "CarsBy1000People": 231,
+    "CarsByCountryTotal": 329120000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "KZ",
+    "country": "Kazakhstan",
+    "CarsBy1000People": 230,
+    "CarsByCountryTotal": 5085400,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "HN",
+    "country": "Honduras",
+    "CarsBy1000People": 222,
+    "CarsByCountryTotal": 2200000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "BZ",
+    "country": "Belize",
+    "CarsBy1000People": 222,
+    "CarsByCountryTotal": 86840,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "PA",
+    "country": "Panama",
+    "CarsBy1000People": 218,
+    "CarsByCountryTotal": 939000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MN",
+    "country": "Mongolia",
+    "CarsBy1000People": 217,
+    "CarsByCountryTotal": 723218,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "SC",
+    "country": "Seychelles",
+    "CarsBy1000People": 210,
+    "CarsByCountryTotal": 23076,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "LC",
+    "country": "Saint Lucia",
+    "CarsBy1000People": 208,
+    "CarsByCountryTotal": 37936,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MK",
+    "country": "North Macedonia",
+    "CarsBy1000People": 205,
+    "CarsByCountryTotal": 427000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "VC",
+    "country": "Saint Vincent and the Grenadines",
+    "CarsBy1000People": 204,
+    "CarsByCountryTotal": 22561,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "KG",
+    "country": "Kyrgyzstan",
+    "CarsBy1000People": 201,
+    "CarsByCountryTotal": 1300000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "ZA",
+    "country": "South Africa",
+    "CarsBy1000People": 188,
+    "CarsByCountryTotal": 11400000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "DZ",
+    "country": "Algeria",
+    "CarsBy1000People": 184,
+    "CarsByCountryTotal": 8000000,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "IR",
+    "country": "Iran",
+    "CarsBy1000People": 183,
+    "CarsByCountryTotal": 15963000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "LY",
+    "country": "Libya",
+    "CarsBy1000People": 183,
+    "CarsByCountryTotal": 1280000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "MO",
+    "country": "Macau",
+    "CarsBy1000People": 180,
+    "CarsByCountryTotal": 120075,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "TN",
+    "country": "Tunisia",
+    "CarsBy1000People": 177,
+    "CarsByCountryTotal": 2072000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "AM",
+    "country": "Armenia",
+    "CarsBy1000People": 177,
+    "CarsByCountryTotal": 524039,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "BO",
+    "country": "Bolivia",
+    "CarsBy1000People": 174,
+    "CarsByCountryTotal": 2000000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "JO",
+    "country": "Jordan",
+    "CarsBy1000People": 169,
+    "CarsByCountryTotal": 1728144,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "ST",
+    "country": "Sao Tome and Principe",
+    "CarsBy1000People": 165,
+    "CarsByCountryTotal": 34050,
+    "CarsByCountryDataYear": 2017
+  },
+  {
+    "flagCode": "TO",
+    "country": "Tonga",
+    "CarsBy1000People": 162,
+    "CarsByCountryTotal": 16717,
+    "CarsByCountryDataYear": 2018
+  },
+  {
+    "flagCode": "LK",
+    "country": "Sri Lanka",
+    "CarsBy1000People": 157,
+    "CarsByCountryTotal": 3427150,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "SA",
+    "country": "Saudi Arabia",
+    "CarsBy1000People": 156,
+    "CarsByCountryTotal": 5346120,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "BT",
+    "country": "Bhutan",
+    "CarsBy1000People": 150,
+    "CarsByCountryTotal": 116926,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "NA",
+    "country": "Namibia",
+    "CarsBy1000People": 148,
+    "CarsByCountryTotal": 418292,
+    "CarsByCountryDataYear": 2017
+  },
+  {
+    "flagCode": "AZ",
+    "country": "Azerbaijan",
+    "CarsBy1000People": 146,
+    "CarsByCountryTotal": 1473563,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "SG",
+    "country": "Singapore",
+    "CarsBy1000People": 146,
+    "CarsByCountryTotal": 854475,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "FJ",
+    "country": "Fiji",
+    "CarsBy1000People": 145,
+    "CarsByCountryTotal": 130000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "NI",
+    "country": "Nicaragua",
+    "CarsBy1000People": 144,
+    "CarsByCountryTotal": 944380,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "EC",
+    "country": "Ecuador",
+    "CarsBy1000People": 143,
+    "CarsByCountryTotal": 2535853,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "VE",
+    "country": "Venezuela",
+    "CarsBy1000People": 140,
+    "CarsByCountryTotal": 4100000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "MM",
+    "country": "Myanmar",
+    "CarsBy1000People": 138,
+    "CarsByCountryTotal": 7560000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "CV",
+    "country": "Cape Verde",
+    "CarsBy1000People": 133,
+    "CarsByCountryTotal": 72455,
+    "CarsByCountryDataYear": 2018
+  },
+  {
+    "flagCode": "WS",
+    "country": "Samoa",
+    "CarsBy1000People": 124,
+    "CarsByCountryTotal": 25235,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "PH",
+    "country": "Philippines",
+    "CarsBy1000People": 120,
+    "CarsByCountryTotal": 13889136,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "PE",
+    "country": "Peru",
+    "CarsBy1000People": 116,
+    "CarsByCountryTotal": 3771260,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "NP",
+    "country": "Nepal",
+    "CarsBy1000People": 113,
+    "CarsByCountryTotal": 3241805,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "IQ",
+    "country": "Iraq",
+    "CarsBy1000People": 111,
+    "CarsByCountryTotal": 4715000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "MA",
+    "country": "Morocco",
+    "CarsBy1000People": 111,
+    "CarsByCountryTotal": 4060000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "HK",
+    "country": "Hong Kong",
+    "CarsBy1000People": 109,
+    "CarsByCountryTotal": 828446,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "SY",
+    "country": "Syria",
+    "CarsBy1000People": 102,
+    "CarsByCountryTotal": 2051000,
+    "CarsByCountryDataYear": 2023
+  },
+  {
+    "flagCode": "TM",
+    "country": "Turkmenistan",
+    "CarsBy1000People": 102,
+    "CarsByCountryTotal": 603621,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "GL",
+    "country": "Greenland",
+    "CarsBy1000People": 100,
+    "CarsByCountryTotal": 5700,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "FM",
+    "country": "Micronesia",
+    "CarsBy1000People": 96,
+    "CarsByCountryTotal": 11014,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "UZ",
+    "country": "Uzbekistan",
+    "CarsBy1000People": 87,
+    "CarsByCountryTotal": 3051734,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "ID",
+    "country": "Indonesia",
+    "CarsBy1000People": 82,
+    "CarsByCountryTotal": 22500000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "JM",
+    "country": "Jamaica",
+    "CarsBy1000People": 81,
+    "CarsByCountryTotal": 237890,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "GM",
+    "country": "Gambia",
+    "CarsBy1000People": 80,
+    "CarsByCountryTotal": 200000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "ZW",
+    "country": "Zimbabwe",
+    "CarsBy1000People": 76,
+    "CarsByCountryTotal": 1115000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "TD",
+    "country": "Chad",
+    "CarsBy1000People": 74,
+    "CarsByCountryTotal": 1124000,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "VU",
+    "country": "Vanuatu",
+    "CarsBy1000People": 71,
+    "CarsByCountryTotal": 21148,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "EG",
+    "country": "Egypt",
+    "CarsBy1000People": 70,
+    "CarsByCountryTotal": 7195355,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "PK",
+    "country": "Pakistan",
+    "CarsBy1000People": 69,
+    "CarsByCountryTotal": 17000000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "KE",
+    "country": "Kenya",
+    "CarsBy1000People": 69,
+    "CarsByCountryTotal": 3608110,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "SV",
+    "country": "El Salvador",
+    "CarsBy1000People": 68,
+    "CarsByCountryTotal": 437160,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "CU",
+    "country": "Cuba",
+    "CarsBy1000People": 67,
+    "CarsByCountryTotal": 755250,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "SN",
+    "country": "Senegal",
+    "CarsBy1000People": 65,
+    "CarsByCountryTotal": 1067370,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "NG",
+    "country": "Nigeria",
+    "CarsBy1000People": 63,
+    "CarsByCountryTotal": 12500000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "BD",
+    "country": "Bangladesh",
+    "CarsBy1000People": 60,
+    "CarsByCountryTotal": 10000000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "CI",
+    "country": "Ivory Coast",
+    "CarsBy1000People": 60,
+    "CarsByCountryTotal": 1554000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "PS",
+    "country": "Palestine",
+    "CarsBy1000People": 58,
+    "CarsByCountryTotal": 276878,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "IN",
+    "country": "India",
+    "CarsBy1000People": 57,
+    "CarsByCountryTotal": 76000000,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "AF",
+    "country": "Afghanistan",
+    "CarsBy1000People": 55,
+    "CarsByCountryTotal": 2342543,
+    "CarsByCountryDataYear": 2024
+  },
+  {
+    "flagCode": "VN",
+    "country": "Vietnam",
+    "CarsBy1000People": 53,
+    "CarsByCountryTotal": 5038888,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "YE",
+    "country": "Yemen",
+    "CarsBy1000People": 52,
+    "CarsByCountryTotal": 1522770,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "TJ",
+    "country": "Tajikistan",
+    "CarsBy1000People": 51,
+    "CarsByCountryTotal": 500000,
+    "CarsByCountryDataYear": 2021
+  },
+  {
+    "flagCode": "MG",
+    "country": "Madagascar",
+    "CarsBy1000People": 48,
+    "CarsByCountryTotal": 1302000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "KM",
+    "country": "Comoros",
+    "CarsBy1000People": 47,
+    "CarsByCountryTotal": 34898,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "GH",
+    "country": "Ghana",
+    "CarsBy1000People": 46,
+    "CarsByCountryTotal": 1405000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "SL",
+    "country": "Sierra Leone",
+    "CarsBy1000People": 40,
+    "CarsByCountryTotal": 300000,
+    "CarsByCountryDataYear": 2017
+  },
+  {
+    "flagCode": "DJ",
+    "country": "Djibouti",
+    "CarsBy1000People": 40,
+    "CarsByCountryTotal": 40000,
+    "CarsByCountryDataYear": 2022
+  },
+  {
+    "flagCode": "AO",
+    "country": "Angola",
+    "CarsBy1000People": 36,
+    "CarsByCountryTotal": 1145000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "TG",
+    "country": "Togo",
+    "CarsBy1000People": 33,
+    "CarsByCountryTotal": 268000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "CD",
+    "country": "DR Congo",
+    "CarsBy1000People": 32,
+    "CarsByCountryTotal": 2791500,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "KI",
+    "country": "Kiribati",
+    "CarsBy1000People": 31,
+    "CarsByCountryTotal": 3706,
+    "CarsByCountryDataYear": 2017
+  },
+  {
+    "flagCode": "ZM",
+    "country": "Zambia",
+    "CarsBy1000People": 29,
+    "CarsByCountryTotal": 510000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "KH",
+    "country": "Cambodia",
+    "CarsBy1000People": 27,
+    "CarsByCountryTotal": 456000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "BJ",
+    "country": "Benin",
+    "CarsBy1000People": 27,
+    "CarsByCountryTotal": 320000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MZ",
+    "country": "Mozambique",
+    "CarsBy1000People": 26,
+    "CarsByCountryTotal": 800878,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "GA",
+    "country": "Gabon",
+    "CarsBy1000People": 26,
+    "CarsByCountryTotal": 56600,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "ER",
+    "country": "Eritrea",
+    "CarsBy1000People": 23,
+    "CarsByCountryTotal": 72405,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "BF",
+    "country": "Burkina Faso",
+    "CarsBy1000People": 22,
+    "CarsByCountryTotal": 447000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "GN",
+    "country": "Guinea",
+    "CarsBy1000People": 22,
+    "CarsByCountryTotal": 259731,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "LR",
+    "country": "Liberia",
+    "CarsBy1000People": 22,
+    "CarsByCountryTotal": 110000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "UG",
+    "country": "Uganda",
+    "CarsBy1000People": 21,
+    "CarsByCountryTotal": 920000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "NE",
+    "country": "Niger",
+    "CarsBy1000People": 21,
+    "CarsByCountryTotal": 436420,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "SB",
+    "country": "Solomon Islands",
+    "CarsBy1000People": 19,
+    "CarsByCountryTotal": 13138,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "CM",
+    "country": "Cameroon",
+    "CarsBy1000People": 18,
+    "CarsByCountryTotal": 467000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "RW",
+    "country": "Rwanda",
+    "CarsBy1000People": 17,
+    "CarsByCountryTotal": 221000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "MR",
+    "country": "Mauritania",
+    "CarsBy1000People": 14,
+    "CarsByCountryTotal": 65000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "ML",
+    "country": "Mali",
+    "CarsBy1000People": 13,
+    "CarsByCountryTotal": 257000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "MW",
+    "country": "Malawi",
+    "CarsBy1000People": 13,
+    "CarsByCountryTotal": 240000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "TZ",
+    "country": "Tanzania",
+    "CarsBy1000People": 12,
+    "CarsByCountryTotal": 700000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "HT",
+    "country": "Haiti",
+    "CarsBy1000People": 11,
+    "CarsByCountryTotal": 126180,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "PG",
+    "country": "Papua New Guinea",
+    "CarsBy1000People": 11,
+    "CarsByCountryTotal": 100993,
+    "CarsByCountryDataYear": 2016
+  },
+  {
+    "flagCode": "ET",
+    "country": "Ethiopia",
+    "CarsBy1000People": 10,
+    "CarsByCountryTotal": 1200000,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "BI",
+    "country": "Burundi",
+    "CarsBy1000People": 10,
+    "CarsByCountryTotal": 117000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "CF",
+    "country": "Central African Republic",
+    "CarsBy1000People": 8,
+    "CarsByCountryTotal": 37475,
+    "CarsByCountryDataYear": 2014
+  },
+  {
+    "flagCode": "SO",
+    "country": "Somalia",
+    "CarsBy1000People": 5,
+    "CarsByCountryTotal": 80000,
+    "CarsByCountryDataYear": 2017
+  },
+  {
+    "flagCode": "SD",
+    "country": "Sudan",
+    "CarsBy1000People": 4,
+    "CarsByCountryTotal": 181000,
+    "CarsByCountryDataYear": 2019
+  },
+  {
+    "flagCode": "CG",
+    "country": "Republic of the Congo",
+    "CarsBy1000People": 4,
+    "CarsByCountryTotal": 22540,
+    "CarsByCountryDataYear": 2020
+  },
+  {
+    "flagCode": "KP",
+    "country": "North Korea",
+    "CarsBy1000People": 1,
+    "CarsByCountryTotal": 30000,
+    "CarsByCountryDataYear": 2022
+  }
+]
